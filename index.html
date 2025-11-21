@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shivam Gupta — Profile</title>
+  <style>
+    :root{
+      --accent:#0a66c2;
+      --muted:#666;
+      --card-bg:#fff;
+      --page-bg:#f3f6fb;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0;background:var(--page-bg);color:#111;}
+    .container{max-width:900px;margin:36px auto;padding:20px;}
+    .card{background:var(--card-bg);border-radius:12px;box-shadow:0 6px 18px rgba(10,10,10,0.08);padding:22px;display:flex;gap:20px;align-items:flex-start;}
+    .avatar{width:140px;height:140px;border-radius:12px;overflow:hidden;flex:0 0 140px;background:#eee;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--muted);}
+    .content{flex:1;}
+    h1{margin:0;font-size:24px;}
+    .headline{color:var(--muted);margin-top:6px;margin-bottom:12px;}
+    .section{margin-top:18px;}
+    .bio{line-height:1.55;color:#222;}
+    .meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:14px;}
+    .btn-row{margin-top:14px;}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;}
+    .btn--primary{background:var(--accent);color:#fff;}
+    .btn--muted{background:#eef3fb;color:var(--accent);border:1px solid rgba(10,102,194,0.06);}
+    .list{margin:6px 0 0;padding-left:20px;color:#222;}
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px;}
+    @media (max-width:600px){.card{flex-direction:column;align-items:center}.avatar{width:120px;height:120px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" role="region" aria-label="LinkedIn-style profile card for Shivam Gupta">
+      <div class="avatar" id="avatar">
+        Photo
+      </div>
+
+      <div class="content">
+        <h1>Shivam Gupta</h1>
+        <div class="headline">STEM Student • BSc IT (First Year)</div>
+
+        <div class="meta">
+          <div>Location: Mumbai, India</div>
+          <div>Connections: (public on LinkedIn)</div>
+        </div>
+
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://www.linkedin.com/in/shivam-gupta-815660353?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">View on LinkedIn</a>
+          <a class="btn btn--muted" href="mailto:example@example.com">Email</a>
+        </div>
+
+        <div class="section">
+          <h3>About</h3>
+          <p class="bio" id="about">
+            Hello! I'm Shivam Gupta, a passionate First Year BSc IT student with a keen interest in technology, programming, and problem-solving.
+          </p>
+        </div>
+
+        <div class="section">
+          <h3>Education</h3>
+          <ul class="list">
+            <li>BSc Information Technology — University (First Year)</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h3>Skills & Interests</h3>
+          <ul class="list">
+            <li>Programming & Problem Solving</li>
+            <li>Web & App Development (learning)</li>
+            <li>Technology & STEM topics</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      This HTML was generated from the provided LinkedIn profile URL. Replace placeholders (photo, email) with actual information.
+    </footer>
+  </div>
+</body>
+</html>
